@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "CIRE: raw high-density EEG while judging literal or ironic intent in Chinese spoken utterances (38 participants)",
+  "description": "CIRE contains raw, continuous high-density scalp EEG from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed a literal or ironic (non-literal) attitudinal intention. Participants judged the speaker's intended meaning by key press across five blocks. The release includes only the unprocessed 1000 Hz recordings, with events and participant demographics. Preprocessed EEG, audio stimuli and acoustic embeddings remain in the source record.",
+  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz, with 122 EEG channels stored in EDF files (the publication describes a 128-channel cap, AFz ground, FCz reference). Participants completed five blocks of an intention-judgement task on spoken Chinese utterances. No filtering, re-referencing, resampling or epoching was applied.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Gaoyan Zhang": {
       "orcid": "0000-0001-5189-9229"
@@ -16,6 +21,31 @@
     },
     "Yingyi Luo": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "speech intention"
+    },
+    {
+      "term": "irony"
+    },
+    {
+      "term": "prosody"
+    },
+    {
+      "term": "Mandarin Chinese"
+    },
+    {
+      "term": "emotion"
+    },
+    {
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.57760/sciencedb.23372",
@@ -38,14 +68,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "41.96 GB (190 files)"
   ],
@@ -56,27 +83,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "CIRE (Chinese Intention Recognition EEG) is a high-density 128-channel EEG dataset recorded at 1,000 Hz from 38 healthy Mandarin-speaking adults. Participants listened to spoken utterances produced with literal or ironic/non-literal prosodic emotion and judged the speaker's intention, enabling the study of how prosodic emotion modulates speech intention decoding. The release contains raw continuous EDF recordings across 188 sessions in BIDS format.",
-  "methods_description": "EEG was acquired with a Neuroscan Quik-Cap (extended 10-5, 128 channels) and SynAmps 2/RT amplifier at 1,000 Hz, with FCz reference and AFz ground. Participants heard 240 target utterances plus fillers over in-ear tubephones across 5 sessions of 55 trials each. Each trial had a visual cue, fixation, audio playback and a keypress judgment of literal versus non-literal intention.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "speech intention"
-    },
-    {
-      "term": "prosodic emotion"
-    },
-    {
-      "term": "Mandarin Chinese"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "irony"
-    }
-  ],
-  "source_hash": "3d5098fb808cd7db20315f82dca2f7112ca1c64d0bbfd1f2121d815cecf886db"
+  "source_hash": "c272cceb137082319bfe15c62da1fa757cd8bf193715301379665a3534107ccb"
 }
