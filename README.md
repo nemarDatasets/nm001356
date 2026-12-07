@@ -21,7 +21,7 @@ Raw continuous scalp EEG (Neuroscan Quik-Cap and SynAmps 2/RT, 1000 Hz, EDF) fro
 
 - Participants: 38. The publication states that 40 students were recruited and two were excluded (one for poor EEG signal quality, one for behavioural performance more than three standard deviations below the mean), leaving data from 38 participants; the record holds these 38 (`sub-01` to `sub-38`). `participants.tsv` gives age, sex and handedness per participant, from the record's participant table.
 - Sessions: `ses-01` to `ses-05` are the experiment's five blocks as labelled in the source. Two blocks are absent (`sub-05` `ses-02`, `sub-32` `ses-05`); the publication states that use of the emergency stop button led to the exclusion of two blocks.
-- Recordings: 188 continuous recordings (38 participants x 5 blocks, minus 2), 51.24 h in total, measured from the file headers (12 to 26 minutes each).
+- Recordings: 188 continuous recordings (38 participants x 5 blocks, minus 2), 51.26 h in total, measured from the EDF file headers (12 to 26 minutes each).
 - Task label `CIRE`: the source's label for the spoken-utterance intention-judgement task.
 - Events: `events.tsv` lists the EDF annotations of each recording. `trial_type` holds the annotation code as stored in the file (for example 10, 11-14, 21-24, 101, 102, 255). The `value` column is an index assigned when the annotations were read and is not consistent between files; use `trial_type`. The record and the publication do not document the meaning of each code.
 
