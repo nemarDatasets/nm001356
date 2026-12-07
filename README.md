@@ -19,7 +19,7 @@ Raw continuous scalp EEG (Neuroscan Quik-Cap and SynAmps 2/RT, 1000 Hz, EDF) fro
 
 ## Participants, sessions and recordings
 
-- Participants: 38. The publication states that 40 students were recruited and two were excluded (one for poor EEG signal quality, one for behavioural performance more than three standard deviations below the mean), leaving data from 38 participants; the record holds these 38 (`sub-01` to `sub-38`). `participants.tsv` gives age, sex and handedness per participant, from the record's participant table.
+- Participants: 38. The publication states that 40 students were recruited and two were excluded (one for poor EEG signal quality, one for behavioural performance more than three standard deviations below the mean), leaving data from 38 participants; the record holds these 38 (`sub-01` to `sub-38`). `participants.tsv` lists the labels only; per-participant demographics were not included because they could not be checked against the record's participant table. The publication reports for the group: 20 females and 18 males, mean age 21.92 years (SD 1.79), 36 right-handed and 2 left-handed.
 - Sessions: `ses-01` to `ses-05` are the experiment's five blocks as labelled in the source. Two blocks are absent (`sub-05` `ses-02`, `sub-32` `ses-05`); the publication states that use of the emergency stop button led to the exclusion of two blocks.
 - Recordings: 188 continuous recordings (38 participants x 5 blocks, minus 2), 51.26 h in total, measured from the EDF file headers (12 to 26 minutes each).
 - Task label `CIRE`: the source's label for the spoken-utterance intention-judgement task.

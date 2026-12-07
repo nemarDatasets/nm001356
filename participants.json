@@ -1,20 +1,5 @@
 {
-  "age": {
-    "Description": "Age of the participant at the time of EEG acquisition",
-    "Units": "years"
-  },
-  "sex": {
-    "Description": "Biological sex of the participant",
-    "Levels": {
-      "F": "Female",
-      "M": "Male"
-    }
-  },
-  "handedness": {
-    "Description": "Dominant hand of the participant",
-    "Levels": {
-      "R": "Right-handed",
-      "L": "Left-handed"
-    }
+  "participant_id": {
+    "Description": "Subject label as named in the source record (sub-01 to sub-38)"
   }
 }

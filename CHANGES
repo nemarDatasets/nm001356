@@ -1,3 +1,7 @@
+1.0.3 2026-12-07
+  - participants.tsv now lists the subject labels only: the per-participant age, sex and handedness columns were removed because they could not be checked against the source record's participant table (independent audit finding). The README gives the group-level figures stated in the publication instead.
+  - Version in dataset_description.json set to 1.0.3.
+
 1.0.2 2026-12-07
   - README total duration corrected from 51.24 h to 51.26 h, the value measured from the EDF headers of the 188 recordings (the earlier figure was a sum of sidecar durations).
   - Version in dataset_description.json set to 1.0.2.
