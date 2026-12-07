@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CIRE: raw high-density EEG while judging literal or ironic intent in Chinese spoken utterances (38 participants)",
-  "description": "CIRE contains raw, continuous high-density scalp EEG from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed a literal or ironic (non-literal) attitudinal intention. Participants judged the speaker's intended meaning by key press across five blocks. The release includes only the unprocessed 1000 Hz recordings, with events and participant demographics. Preprocessed EEG, audio stimuli and acoustic embeddings remain in the source record.",
-  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz, with 122 EEG channels stored in EDF files (the publication describes a 128-channel cap, AFz ground, FCz reference). Participants completed five blocks of an intention-judgement task on spoken Chinese utterances. No filtering, re-referencing, resampling or epoching was applied.",
+  "description": "CIRE is a raw high-density EEG dataset from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed either a literal or an ironic (non-literal) attitudinal intention. Participants judged the speaker's intended meaning by key press. The dataset contains unprocessed, continuous 1000 Hz recordings across up to five blocks per participant, with participant demographics and event annotations. It supports research on speech intention decoding and prosodic emotion.",
+  "methods_description": "Continuous scalp EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz (122 EEG channels in the extended 10-5 system, AFz ground, FCz reference). Participants completed five blocks of a spoken-utterance intention-judgement task and responded by key press. Recordings are stored as raw EDF files with no filtering, re-referencing, resampling or epoching.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,12 +38,7 @@
       "term": "Mandarin Chinese"
     },
     {
-      "term": "emotion"
-    },
-    {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+      "term": "spoken language comprehension"
     }
   ],
   "related_identifiers": [
@@ -83,5 +78,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "c272cceb137082319bfe15c62da1fa757cd8bf193715301379665a3534107ccb"
+  "source_hash": "1e4172b61a44997c032bd94e1d5e23f824c3bf9daedc6507abcd9257839bb234"
 }
