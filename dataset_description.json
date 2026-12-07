@@ -1,0 +1,34 @@
+{
+  "Name": "CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Gaoyan Zhang",
+    "Shengrui He",
+    "Zhongjie Li",
+    "Jianwu Dang",
+    "Yingyi Luo"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "Participants signed written informed consent prior to the experiment, which included their agreement to the use and public release of anonymized data that contain no directly identifiable personal information, and received monetary compensation for their participation. This study was approved by the Ethics Committee of Tianjin University (TJUE-2022-133)."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://www.scidb.cn/en/detail?dataSetId=4fefa14727964e72a4ae47470b8eb144&version=V4",
+      "DOI": "10.57760/sciencedb.23372",
+      "Version": "V4"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-05957-y"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework CIRE BIDS-EEG curator",
+      "Description": "Extracted raw 1000 Hz 128-channel continuous EDF BIDS-EEG tree from ScienceDB 10.57760/sciencedb.23372 V4 rawData.zip, scrubbed EDF patient/recording/date header fields, normalized ASCII uV units, and populated Neuroscan SynAmps 2/RT hardware sidecars."
+    }
+  ]
+}

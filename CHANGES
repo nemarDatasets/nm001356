@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG curation of CIRE (ScienceDB 10.57760/sciencedb.23372 V4; 38 participants, 188 continuous 1000 Hz 128-channel Neuroscan Quik-Cap SynAmps 2/RT EDF sessions, header-scrubbed).
