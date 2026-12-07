@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CIRE: raw high-density EEG while judging literal or ironic intent in Chinese spoken utterances (38 participants)",
-  "description": "CIRE is a raw high-density EEG dataset from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed either a literal or an ironic (non-literal) attitudinal intention. Participants judged the speaker's intended meaning by key press. The dataset contains unprocessed, continuous 1000 Hz recordings across up to five blocks per participant, with participant demographics and event annotations. It supports research on speech intention decoding and prosodic emotion.",
-  "methods_description": "Continuous scalp EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz (122 EEG channels in the extended 10-5 system, AFz ground, FCz reference). Participants completed five blocks of a spoken-utterance intention-judgement task and responded by key press. Recordings are stored as raw EDF files with no filtering, re-referencing, resampling or epoching.",
+  "description": "CIRE contains raw continuous high-density scalp EEG (122 channels, 1000 Hz, EDF) from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed a literal or ironic attitudinal intention. Participants judged the speaker's intended meaning by key press across five blocks. The dataset includes only the unprocessed recordings, to support research on speech intention decoding modulated by prosodic emotion.",
+  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz, using a 128-channel cap layout with AFz as ground and FCz as reference. The EDF files hold 122 EEG channels. Each participant completed five blocks of an intention-judgement task with spoken utterances, and responded by key press. No filtering, re-referencing, resampling or epoching was applied to the raw data.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,6 +33,9 @@
     },
     {
       "term": "prosody"
+    },
+    {
+      "term": "emotion"
     },
     {
       "term": "Mandarin Chinese"
@@ -78,5 +81,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "1e4172b61a44997c032bd94e1d5e23f824c3bf9daedc6507abcd9257839bb234"
+  "source_hash": "1245ed4e8f48b52fca2b543ef4bb0392412110cb258d1a7c10f0d72814347c11"
 }
