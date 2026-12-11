@@ -1,6 +1,8 @@
-# CIRE: raw high-density EEG while judging literal or ironic intent in Chinese spoken utterances (38 participants)
+# CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion
 
 ## What this dataset is
+
+**Scope of this NEMAR copy (raw EEG only):** the title above is the published title of the Science Data Bank release (https://doi.org/10.57760/sciencedb.23372, version V4, CC0-1.0). This NEMAR copy contains only the raw, unsegmented continuous EEG recordings from `rawData.zip` (38 participants, 188 EDF recordings across up to five blocks per participant, 51.26 h). It does not include the original spoken audio stimuli or the processed data and feature files (preprocessed 256 Hz EEGLAB EEG, Wav2Vec2 acoustic embeddings and word-level alignment tables), which remain available in the source release.
 
 Raw continuous scalp EEG (Neuroscan Quik-Cap and SynAmps 2/RT, 1000 Hz, EDF) from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed a literal or a non-literal (ironic) attitudinal intention and judged the speaker's intended meaning by key press (`task-CIRE`). This dataset holds the raw, unsegmented recordings only; the source record's preprocessed EEG, audio stimuli, acoustic embeddings and word-level labels are not included. The recordings are raw: no filtering, re-referencing, resampling or epoching was applied.
 

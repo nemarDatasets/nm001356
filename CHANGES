@@ -1,3 +1,9 @@
+1.0.4 2026-12-11
+  - Metadata-only revision answering NEMAR review UID 223115: Name, README.md heading and NEMAR metadata title now use the published source dataset title "CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion" (Science Data Bank, doi:10.57760/sciencedb.23372, version V4), replacing the descriptive title set in 1.0.1.
+  - README.md keeps and highlights the scope description that this NEMAR copy contains only the raw continuous EEG recordings, not the original audio stimuli or the processed EEG/feature files. Source DOI, version V4, creator attribution and CC0-1.0 licence are preserved unchanged.
+  - Added .gitattributes so JSON, TSV, HTML, VHDR, VMRK, Markdown, README, CHANGES and LICENSE stay in regular Git. No recordings or sidecars changed.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-07
   - participants.tsv now lists the subject labels only: the per-participant age, sex and handedness columns were removed because they could not be checked against the source record's participant table (independent audit finding). The README gives the group-level figures stated in the publication instead.
   - Version in dataset_description.json set to 1.0.3.
