@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion",
-  "description": "CIRE contains raw continuous high-density scalp EEG (122 channels, 1000 Hz, EDF) from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed a literal or ironic attitudinal intention. Participants judged the speaker's intended meaning by key press across five blocks. The dataset includes only the unprocessed recordings, to support research on speech intention decoding modulated by prosodic emotion.",
-  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz, using a 128-channel cap layout with AFz as ground and FCz as reference. The EDF files hold 122 EEG channels. Each participant completed five blocks of an intention-judgement task with spoken utterances, and responded by key press. No filtering, re-referencing, resampling or epoching was applied to the raw data.",
+  "description": "Raw continuous scalp EEG recorded at 1000 Hz from 38 Mandarin-speaking university students while they listened to spoken Chinese sentences. The prosody of each sentence conveyed either a literal or a non-literal (ironic) attitudinal intention, and participants judged the speaker's intended meaning by key press. This copy contains only the unsegmented raw recordings (188 EDF files, about 51 hours across up to five blocks per participant). It supports research on decoding speech intention modulated by prosodic emotion.",
+  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz, with AFz as ground and FCz as reference. Each EDF file holds 122 EEG channels on extended 10-5 positions plus an annotation track. Participants listened to spoken Chinese utterances in five blocks and judged the speaker's intention by key press. No filtering, re-referencing, resampling or epoching was applied to the raw data.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,19 +29,21 @@
       "term": "speech intention"
     },
     {
-      "term": "irony"
-    },
-    {
       "term": "prosody"
     },
     {
       "term": "emotion"
     },
     {
+      "term": "irony"
+    },
+    {
       "term": "Mandarin Chinese"
     },
     {
-      "term": "spoken language comprehension"
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
     }
   ],
   "related_identifiers": [
@@ -79,7 +81,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "1245ed4e8f48b52fca2b543ef4bb0392412110cb258d1a7c10f0d72814347c11"
+  "source_hash": "a678e65e2f0d17a766db1eba9056c9eb34be0ba6851f530e39c7471efe28a75d"
 }
