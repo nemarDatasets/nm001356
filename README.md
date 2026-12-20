@@ -29,11 +29,69 @@ Raw continuous scalp EEG (Neuroscan Quik-Cap and SynAmps 2/RT, 1000 Hz, EDF) fro
 
 ## Channels
 
-Each recording stores 122 EEG channels (extended 10-5 positions) at 1000 Hz plus the EDF annotation track (listed as `EDF Annotations`, type `MISC`). The publication describes the recording as made with a 128-channel cap, with AFz as ground and FCz as reference; the source EDF files hold 122 EEG channels.
+Each of the 188 continuous EDF recordings has exactly 123 total channels at 1000 Hz: 122 EEG channels (extended 10-5 positions) plus one EDF annotation track named `EDF Annotations` with type `MISC`. The same 123-channel total is recorded in every recording's `*_channels.tsv` and `*_eeg.json` sidecars (`EEGChannelCount`: 122 and `MiscChannelCount`: 1). The publication describes the recording as made with a 128-channel cap, with AFz as ground and FCz as reference; the source EDF files hold 122 EEG channels plus the annotation channel.
 
 ## Other content
 
 - `derivatives/neuralreport/`: an automated signal-quality summary (HTML report and JSON summary) computed by NEMAR from the converted recordings. It is not part of the source record.
+
+## Directory layout
+
+The following files and directories are present on disk:
+
+```text
+dataset_description.json
+LICENSE
+README.md
+CHANGES
+participants.tsv
+participants.json
+task-CIRE_events.json
+sub-01/
+sub-02/
+sub-03/
+sub-04/
+sub-05/
+sub-06/
+sub-07/
+sub-08/
+sub-09/
+sub-10/
+sub-11/
+sub-12/
+sub-13/
+sub-14/
+sub-15/
+sub-16/
+sub-17/
+sub-18/
+sub-19/
+sub-20/
+sub-21/
+sub-22/
+sub-23/
+sub-24/
+sub-25/
+sub-26/
+sub-27/
+sub-28/
+sub-29/
+sub-30/
+sub-31/
+sub-32/
+sub-33/
+sub-34/
+sub-35/
+sub-36/
+sub-37/
+sub-38/
+derivatives/neuralreport/README.md
+derivatives/neuralreport/dataset_description.json
+derivatives/neuralreport/report.html
+derivatives/neuralreport/summary.json
+```
+
+There are no `code` or `sourcedata` paths on disk. `rawData.zip` is in the upstream ScienceDB record and is not stored on disk in this NEMAR copy.
 
 ## Ethics
 

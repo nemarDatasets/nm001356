@@ -1,23 +1,29 @@
-1.0.4 2026-12-11
+1.0.5	2026-12-20
+  - Replaced the abridged LICENSE with the official NEMAR CC0-1.0 publication text.
+  - README.md now explicitly documents 123 total channels per recording (122 EEG plus 1 EDF Annotations MISC channel) across all 188 continuous EDF recordings, and records the accurate on-disk directory layout, including that code/ and sourcedata/ are absent and rawData.zip remains upstream.
+  - Normalized all CHANGES release headers to strict tab-delimited version and date fields.
+  - Version in dataset_description.json set to 1.0.5.
+
+1.0.4	2026-12-11
   - Metadata-only revision answering NEMAR review UID 223115: Name, README.md heading and NEMAR metadata title now use the published source dataset title "CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion" (Science Data Bank, doi:10.57760/sciencedb.23372, version V4), replacing the descriptive title set in 1.0.1.
   - README.md keeps and highlights the scope description that this NEMAR copy contains only the raw continuous EEG recordings, not the original audio stimuli or the processed EEG/feature files. Source DOI, version V4, creator attribution and CC0-1.0 licence are preserved unchanged.
   - Added .gitattributes so JSON, TSV, HTML, VHDR, VMRK, Markdown, README, CHANGES and LICENSE stay in regular Git. No recordings or sidecars changed.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-07
+1.0.3	2026-12-07
   - participants.tsv now lists the subject labels only: the per-participant age, sex and handedness columns were removed because they could not be checked against the source record's participant table (independent audit finding). The README gives the group-level figures stated in the publication instead.
   - Version in dataset_description.json set to 1.0.3.
 
-1.0.2 2026-12-07
+1.0.2	2026-12-07
   - README total duration corrected from 51.24 h to 51.26 h, the value measured from the EDF headers of the 188 recordings (the earlier figure was a sum of sidecar durations).
   - Version in dataset_description.json set to 1.0.2.
 
-1.0.1 2026-12-07
+1.0.1	2026-12-07
   - Name and README title now say what the dataset contains (raw high-density EEG of 38 participants judging literal or ironic intent in Chinese spoken utterances); the source record title, creators, DOI and version V4 are kept in the README Source and Citation sections and in HowToAcknowledge.
   - README rewritten: converted (raw EDF of rawData.zip) and omitted parts of the record, participant count from the publication, the two absent blocks, task label, events, and the channel count (the files hold 122 EEG channels; the earlier text said 128).
   - task-CIRE_events.json: the `value` column was described with a fixed code mapping (e.g. 1 = 10) that does not hold across files; it is now described as a per-file index, and `trial_type` as the annotation code. No events.tsv changed.
   - ReferencesAndLinks now also lists the source record DOI.
   - Version in dataset_description.json set to 1.0.1.
 
-1.0.0 2026-12-06
+1.0.0	2026-12-06
   - Initial BIDS-EEG curation of CIRE (ScienceDB 10.57760/sciencedb.23372 V4; 38 participants, 188 continuous 1000 Hz 128-channel Neuroscan Quik-Cap SynAmps 2/RT EDF sessions, header-scrubbed).
