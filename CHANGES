@@ -1,3 +1,8 @@
+1.0.6	2026-12-25
+	- Normalized the events.tsv value column to match numeric trial_type trigger codes across all 188 recordings, and updated the README.md Events description accordingly.
+	- Updated dataset_description.json GeneratedBy name and channel count description (123 channels, matching README.md and channels.tsv).
+	- Tracked derivatives/neuralreport/report.html directly in regular Git.
+
 1.0.5	2026-12-20
   - Replaced the abridged LICENSE with the official NEMAR CC0-1.0 publication text.
   - README.md now explicitly documents 123 total channels per recording (122 EEG plus 1 EDF Annotations MISC channel) across all 188 continuous EDF recordings, and records the accurate on-disk directory layout, including that code/ and sourcedata/ are absent and rawData.zip remains upstream.

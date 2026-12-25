@@ -2,7 +2,7 @@
   "Name": "CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "License": "CC0-1.0",
   "Authors": [
     "Gaoyan Zhang",
@@ -29,7 +29,7 @@
   "GeneratedBy": [
     {
       "Name": "CIRE BIDS-EEG curator",
-      "Description": "Extracted raw 1000 Hz 128-channel continuous EDF BIDS-EEG tree from ScienceDB 10.57760/sciencedb.23372 V4 rawData.zip, scrubbed EDF patient/recording/date header fields, normalized ASCII uV units, and populated Neuroscan SynAmps 2/RT hardware sidecars."
+      "Description": "Extracted raw 1000 Hz 123-channel continuous EDF BIDS-EEG tree from ScienceDB 10.57760/sciencedb.23372 V4 rawData.zip, scrubbed EDF patient/recording/date header fields, normalized ASCII uV units, and populated Neuroscan SynAmps 2/RT hardware sidecars."
     }
   ]
 }
