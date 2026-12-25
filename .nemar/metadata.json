@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion",
-  "description": "CIRE is a raw continuous EEG dataset from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed either a literal or a non-literal (ironic) attitudinal intention. Participants judged the speaker's intended meaning by key press. The dataset includes 188 unprocessed 1000 Hz EDF recordings (about 51 hours) across up to five blocks per participant, supporting research on decoding speech intention modulated by prosodic emotion.",
-  "methods_description": "Scalp EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz (122 EEG channels in extended 10-5 positions; AFz ground, FCz reference). Participants listened to spoken Chinese utterances across five blocks and judged the speaker's intention by key press. Recordings are raw, with no filtering, re-referencing, resampling or epoching.",
+  "description": "Raw continuous scalp EEG recorded from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed either a literal or a non-literal (ironic) attitudinal intention. Participants judged the speaker's intended meaning by key press. The recordings were made with a Neuroscan SynAmps 2/RT system at 1000 Hz and comprise 188 EDF recordings across up to five blocks per participant (51.26 h in total). This copy contains the unprocessed EEG only, without audio stimuli or derived features.",
+  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz, using extended 10-5 positions (122 EEG channels plus an annotation track). AFz served as ground and FCz as reference. Each participant completed up to five blocks in which they listened to spoken Chinese utterances and judged the speaker's intended meaning (literal or ironic) by key press. The data are raw, with no filtering, re-referencing, resampling or epoching applied.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,10 +29,7 @@
       "term": "speech intention"
     },
     {
-      "term": "prosody"
-    },
-    {
-      "term": "emotion"
+      "term": "prosodic emotion"
     },
     {
       "term": "irony"
@@ -82,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "332dcbf8eec9b5cc3c4e7a5f96b683de8351ccba02a4887d2f30edf73a64d14a"
+  "source_hash": "7fcbc6c99a2602b6e6eeb2b9ed2418b86ec3c064ebcb14088fef95272bfd9635"
 }
