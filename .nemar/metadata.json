@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion",
-  "description": "CIRE is a raw continuous scalp EEG dataset from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed a literal or a non-literal (ironic) attitudinal intention. Participants judged the speaker's intended meaning by key press. The dataset contains 188 unprocessed 1000 Hz EDF recordings (about 51 hours) across up to five blocks per participant, and it supports research on decoding speech intention modulated by prosodic emotion.",
-  "methods_description": "Continuous EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz, with 122 EEG channels in extended 10-5 positions in the converted files. Participants completed five blocks of a spoken-utterance intention-judgement task. No filtering, re-referencing, resampling or epoching was applied to the recordings.",
+  "description": "CIRE is a raw continuous EEG dataset from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed either a literal or a non-literal (ironic) attitudinal intention. Participants judged the speaker's intended meaning by key press. The dataset includes 188 unprocessed 1000 Hz EDF recordings (about 51 hours) across up to five blocks per participant, supporting research on decoding speech intention modulated by prosodic emotion.",
+  "methods_description": "Scalp EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz (122 EEG channels in extended 10-5 positions; AFz ground, FCz reference). Participants listened to spoken Chinese utterances across five blocks and judged the speaker's intention by key press. Recordings are raw, with no filtering, re-referencing, resampling or epoching.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,10 @@
       "term": "speech intention"
     },
     {
-      "term": "prosodic emotion"
+      "term": "prosody"
+    },
+    {
+      "term": "emotion"
     },
     {
       "term": "irony"
@@ -79,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f13c3cb0e2a775a5f24ec4966b19e053f9d551295de3751d1b01e07627ad9846"
+  "source_hash": "332dcbf8eec9b5cc3c4e7a5f96b683de8351ccba02a4887d2f30edf73a64d14a"
 }
