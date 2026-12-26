@@ -31,5 +31,6 @@
       "Name": "CIRE BIDS-EEG curator",
       "Description": "Extracted raw 1000 Hz 123-channel continuous EDF BIDS-EEG tree from ScienceDB 10.57760/sciencedb.23372 V4 rawData.zip, scrubbed EDF patient/recording/date header fields, normalized ASCII uV units, and populated Neuroscan SynAmps 2/RT hardware sidecars."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001356"
 }
