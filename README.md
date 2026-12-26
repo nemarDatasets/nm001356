@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001356-blue)](https://doi.org/10.82901/nemar.nm001356)
+
 # CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion
 
 ## What this dataset is
