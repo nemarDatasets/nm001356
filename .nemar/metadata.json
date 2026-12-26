@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic emotion",
-  "description": "Raw continuous scalp EEG recorded from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed either a literal or a non-literal (ironic) attitudinal intention. Participants judged the speaker's intended meaning by key press. The recordings were made with a Neuroscan SynAmps 2/RT system at 1000 Hz and comprise 188 EDF recordings across up to five blocks per participant (51.26 h in total). This copy contains the unprocessed EEG only, without audio stimuli or derived features.",
-  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz, using extended 10-5 positions (122 EEG channels plus an annotation track). AFz served as ground and FCz as reference. Each participant completed up to five blocks in which they listened to spoken Chinese utterances and judged the speaker's intended meaning (literal or ironic) by key press. The data are raw, with no filtering, re-referencing, resampling or epoching applied.",
+  "description": "Raw continuous scalp EEG (Neuroscan SynAmps 2/RT, 1000 Hz, EDF) from 38 Mandarin-speaking university students who listened to spoken Chinese sentences whose prosody conveyed either a literal or a non-literal (ironic) attitudinal intention. Participants judged the speaker's intended meaning by key press. The dataset supports decoding of speech intention modulated by prosodic emotion. It comprises 188 recordings (51.26 h) across up to five blocks per participant. This NEMAR copy is a BIDS conversion of the raw EEG only from the Science Data Bank release.",
+  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap and SynAmps 2/RT amplifier at 1000 Hz (122 EEG channels at extended 10-5 positions, plus an EDF annotation track). Participants completed five experimental blocks of a spoken-utterance intention-judgement task, responding by key press. The recordings are raw, with no filtering, re-referencing, resampling or epoching.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,10 @@
       "term": "speech intention"
     },
     {
-      "term": "prosodic emotion"
+      "term": "prosody"
+    },
+    {
+      "term": "emotion"
     },
     {
       "term": "irony"
@@ -69,7 +72,7 @@
     "eeg"
   ],
   "sizes": [
-    "41.96 GB (190 files)"
+    "41.96 GB (189 files)"
   ],
   "formats": [
     ".edf",
@@ -79,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7fcbc6c99a2602b6e6eeb2b9ed2418b86ec3c064ebcb14088fef95272bfd9635"
+  "source_hash": "82d0683aca307609aee8b6e72b7bbf8481f1955370184d73d9ef7a1f9e54e0ce"
 }
